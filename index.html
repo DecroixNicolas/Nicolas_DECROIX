@@ -111,652 +111,21 @@
       .memo-right .img-item { flex: 1; min-width: 250px; }
       h1 { font-size: 32px !important; }
     }
-
-    /* GESTION DES LANGUES */
-    .lang-en .fr { display: none !important; }
-    .lang-fr .en { display: none !important; }
-  </style>
-</head>
-<body class="lang-fr">
-
-  <div id="lightbox" onclick="this.style.display='none'">
-    <span class="close">&times;</span>
-    <img id="lightbox-img" src="" alt="Vue agrandie / Zoomed view">
-  </div>
-
-  <header>
-    <nav>
-      <button class="nav-btn active" onclick="switchTab('home')">
-        <span class="fr">Présentation</span><span class="en">Overview</span>
-      </button>
-      <button class="nav-btn" onclick="switchTab('parcours')">
-        <span class="fr">Parcours & Expériences</span><span class="en">Background & Experience</span>
-      </button>
-      <button class="nav-btn" onclick="switchTab('recherche')">
-        <span class="fr">Recherche & Publications</span><span class="en">Research & Publications</span>
-      </button>
-      <button class="nav-btn" onclick="switchTab('skills')">
-        <span class="fr">Compétences</span><span class="en">Skills</span>
-      </button>
-      
-      <!-- BOUTON DE TRADUCTION -->
-      <button id="langToggle" class="nav-btn" onclick="toggleLanguage()" style="margin-left: auto; border: 1px solid var(--accent); color: var(--accent);">🇺🇸 EN</button>
-    </nav>
-  </header>
-
-  <main>
-    <section id="home" class="tab-pane active">
-      <div class="card" style="text-align: center; padding: 60px 30px;">
-        <h1 style="font-size: 42px; color: var(--accent); margin-bottom: 10px;">Nicolas Decroix</h1>
-        <p class="fr" style="font-size: 22px; color: var(--dim); margin-bottom: 35px; font-weight: 300;">Analyse Géopolitique | Spécialisation Sécurité et Défense</p>
-        <p class="en" style="font-size: 22px; color: var(--dim); margin-bottom: 35px; font-weight: 300;">Geopolitical Analysis | Security & Defense Specialization</p>
-        
-        <p class="fr" style="text-align: justify; max-width: 750px; margin: 0 auto; font-size: 18px; color: var(--text);">
-          Étudiant en Master à l'Institut Français de Géopolitique, je me spécialise dans la sécurité de l'espace OTAN. Mon expertise porte sur la militarisation du Flanc Est, l'intégration de l'Europe du Nord dans l'alliance et la sécurité en zone arctique.
-        </p>
-        <p class="en" style="text-align: justify; max-width: 750px; margin: 0 auto; font-size: 18px; color: var(--text);">
-          Master's student at the French Institute of Geopolitics, specializing in the security of the NATO area. My expertise covers the militarization of the Eastern Flank, the integration of Northern Europe into the alliance, and security in the Arctic region.
-        </p>
-
-        <div style="margin-top: 45px;">
-          <a href="mailto:decroix.nicolasfrancois@gmail.com" class="action-btn">
-            <span class="fr">📩 Contactez-moi</span><span class="en">📩 Contact Me</span>
-          </a>
-          <a href="[https://www.linkedin.com/in/nicolas-decroix-816a10263/](https://www.linkedin.com/in/nicolas-decroix-816a10263/)" target="_blank" class="action-btn" style="background: transparent; border: 1px solid var(--accent); color: var(--accent); margin-left: 10px;">🔗 LinkedIn</a>
-        </div>
-      </div>
-    </section>
-
-    <section id="parcours" class="tab-pane">
-      <h2 class="fr">Expériences Professionnelles</h2>
-      <h2 class="en">Professional Experience</h2>
-
-      <div class="card fr">
-        <span class="date">Nov. 2024 — Présent</span>
-        <h3>Student Assistant to the Secretary General</h3>
-        <p>European Reform Universities Alliance (ERUA) - Paris-VIII</p>
-        <hr>
-        <br>
-        <ul>
-          <li>Rapports analytiques de documents européens sur l’éducation pour la secrétaire générale.</li>
-          <li>Création de présentations et d’ateliers de comité de pilotage.</li>
-          <li>Analyse d’assurance qualité et d’impact de l’alliance.</li>
-          <li>Organisation et vérification de conformité sur les bases de données collaboratives de l’alliance.</li>
-          <li>Réunions et productions réalisées intégralement en anglais à destination des partenaires européens.</li>
-          <li>Veille sur les évènements européens du secteur de l’éducation </li>
-        </ul>
-      </div>
-      <div class="card en">
-        <span class="date">Nov. 2024 — Present</span>
-        <h3>Student Assistant to the Secretary General</h3>
-        <p>European Reform Universities Alliance (ERUA) - Paris-VIII</p>
-        <hr>
-        <br>
-        <ul>
-          <li>Analytical reports on European education documents for the Secretary General.</li>
-          <li>Creation of presentations and steering committee workshops.</li>
-          <li>Quality assurance and alliance impact analysis.</li>
-          <li>Organization and compliance verification of the alliance's collaborative databases.</li>
-          <li>Meetings and deliverables entirely in English for European partners.</li>
-          <li>Monitoring of European events in the education sector.</li>
-        </ul>
-      </div>
-
-      <div class="card fr">
-        <span class="date">Juin — Août 2023</span>
-        <h3>Stagiaire Recherche</h3>
-        <p>CNRS - Programme 13-Novembre & Équipex MATRICE</p>
-        <hr>
-        <br>
-        <ul>
-          <li>Transcription de témoignages de victimes des attentats de 2015 en France (programme 13-Novembre) et de déportés français (MATRICE) .</li>
-          <li>Suivi du vade-mecum de transcription.</li>
-          <li>Respect des protocoles et de la clause de confidentialité.</li>
-        </ul>
-      </div>
-      <div class="card en">
-        <span class="date">June — August 2023</span>
-        <h3>Research Intern</h3>
-        <p>CNRS - 13-Novembre Program & Equipex MATRICE</p>
-        <hr>
-        <br>
-        <ul>
-          <li>Transcription of testimonies from victims of the 2015 attacks in France (13-Novembre program) and French deportees (MATRICE).</li>
-          <li>Follow-up of the transcription vade mecum.</li>
-          <li>Compliance with protocols and confidentiality clauses.</li>
-        </ul>
-      </div>
-
-      <div class="card fr">
-        <span class="date">Juillet — Août 2022</span>
-        <h3>Stagiaire au service Urbanisme</h3>
-        <p>Mairie de Caluire-et-Cuire, France</p>
-        <hr>
-        <br>
-        <ul>
-          <li>Étude de faisabilité pour l'implantation de modes de production d'énergie solaire à l'échelle communale.</li>
-          <li>Rédaction de notes de synthèse et de rapports d'analyse à destination de Monsieur le Maire.</li>
-          <li>Utilisation opérationnelle des systèmes d'information géographique (ArcGIS, QGIS).</li>
-        </ul>
-      </div>
-      <div class="card en">
-        <span class="date">July — August 2022</span>
-        <h3>Urban Planning Intern</h3>
-        <p>Caluire-et-Cuire City Hall, France</p>
-        <hr>
-        <br>
-        <ul>
-          <li>Feasibility study for the implementation of solar energy production methods at the municipal level.</li>
-          <li>Drafting of synthesis notes and analysis reports for the Mayor.</li>
-          <li>Operational use of Geographic Information Systems (ArcGIS, QGIS).</li>
-        </ul>
-      </div>
-
-      <h2 class="fr" style="margin-top: 40px;">Cursus Académique</h2>
-      <h2 class="en" style="margin-top: 40px;">Academic Background</h2>
-      
-      <div class="card fr">
-        <span class="date">2024 — 2026</span>
-        <h3>Master de Géopolitique - Spécialisation Nouveaux Acteurs</h3>
-        <p>Institut Français de Géopolitique (IFG) - Université Paris-VIII</p>
-        <p style="font-size: 14px; margin-top: 5px; color: var(--dim);">Master 1 : Mémoire sur la militarisation de la frontière russo-polonaise (17/20).</p>
-      </div>
-      <div class="card en">
-        <span class="date">2024 — 2026</span>
-        <h3>Master's in Geopolitics - Emerging Actors Specialization</h3>
-        <p>French Institute of Geopolitics (IFG) - Paris-VIII University</p>
-        <p style="font-size: 14px; margin-top: 5px; color: var(--dim);">Master 1: Thesis on the militarization of the Russian-Polish border (17/20).</p>
-      </div>
-
-      <div class="card fr">
-        <span class="date">2021 — 2024</span>
-        <h3>Double Licence Histoire & Géographie</h3>
-        <p>Université Jean Moulin Lyon-III | <strong>Mention Bien aux deux licences</strong></p>
-      </div>
-      <div class="card en">
-        <span class="date">2021 — 2024</span>
-        <h3>Dual Bachelor's Degree in History & Geography</h3>
-        <p>Jean Moulin Lyon-III University | <strong>Graduated with Honors in both degrees</strong></p>
-      </div>
-    </section>
-
-    <section id="recherche" class="tab-pane">
-      <h2 class="fr">Recherches en cours</h2>
-      <h2 class="en">Current Research</h2>
-      
-      <div class="card fr" style="border-left: 5px solid var(--accent);">
-        <span class="date">2025 — 2026</span>
-        <h3>Mémoire de Master 2 (En préparation)</h3>
-        <p style="font-size: 18px; font-weight: bold; margin-bottom: 10px;">"La sécuritisation de l'Arctique finlandais : d'un espace périphérique à un espace stratégique"</p>
-        <p style="font-size: 15px; font-weight: bold; color: var(--accent); margin-bottom: 10px;">Terrain de recherche : mai-juin 2026</p>
-        <p style="font-size: 15px; color: var(--dim); text-align: justify;">
-          Analyse de l'évolution des infrastructures militaires et de la posture de défense finlandaise dans l'Arctique suite à l'adhésion à l'OTAN.
-        </p>
-      </div>
-      <div class="card en" style="border-left: 5px solid var(--accent);">
-        <span class="date">2025 — 2026</span>
-        <h3>Master 2 Thesis (In preparation)</h3>
-        <p style="font-size: 18px; font-weight: bold; margin-bottom: 10px;">"The securitization of the Finnish Arctic: from a peripheral area to a strategic space"</p>
-        <p style="font-size: 15px; font-weight: bold; color: var(--accent); margin-bottom: 10px;">Field research: May-June 2026</p>
-        <p style="font-size: 15px; color: var(--dim); text-align: justify;">
-          Analysis of the evolution of military infrastructure and the Finnish defense posture in the Arctic following NATO accession.
-        </p>
-      </div>
-
-      <h2 class="fr" style="margin-top: 40px;">Travaux de Recherche Terminés</h2>
-      <h2 class="en" style="margin-top: 40px;">Completed Research</h2>
-      
-      <div class="card">
-        <div class="memo-flex">
-          <div class="memo-left">
-            <h3 class="fr">Mémoire de Master 1 (17/20)</h3>
-            <h3 class="en">Master 1 Thesis (17/20)</h3>
-            
-            <p class="fr" style="margin-bottom: 12px;"><em>"La Pologne et l'exclave de Kaliningrad : Projet Bouclier Oriental et nouvelles réalités frontalières"</em></p>
-            <p class="en" style="margin-bottom: 12px;"><em>"Poland and the Kaliningrad Exclave: The Eastern Shield Project and new border realities"</em></p>
-            
-            <p class="fr" style="font-size: 14px; text-align: justify; color: var(--dim); margin-bottom: 15px;">
-              Ce travail documente une visite scientifique à l'Université d'Olsztyn (Pologne), et détaille mes échanges directs avec les chercheurs locaux.
-            </p>
-            <p class="en" style="font-size: 14px; text-align: justify; color: var(--dim); margin-bottom: 15px;">
-              This work documents a scientific visit to the University of Olsztyn (Poland), and details my direct exchanges with local researchers.
-            </p>
-
-            <a href="[https://wns.uwm.edu.pl/inp/wizyta-naukowa-studenta-z-francji](https://wns.uwm.edu.pl/inp/wizyta-naukowa-studenta-z-francji)" target="_blank" class="action-btn fr" style="padding: 8px 15px; font-size: 12px;">Article de terrain ↗</a>
-            <a href="[https://wns.uwm.edu.pl/inp/wizyta-naukowa-studenta-z-francji](https://wns.uwm.edu.pl/inp/wizyta-naukowa-studenta-z-francji)" target="_blank" class="action-btn en" style="padding: 8px 15px; font-size: 12px;">Field article ↗</a>
-            
-            <iframe class="pdf-box" src="[https://drive.google.com/file/d/1KI3QPWhbhCqFfbSOaPWnPU9seGUteCB0/preview](https://drive.google.com/file/d/1KI3QPWhbhCqFfbSOaPWnPU9seGUteCB0/preview)"></iframe>
-          </div>
-
-          <div class="memo-right">
-            <div class="img-item" onclick="zoomImage(this)">
-              <img src="carte-nationale.jpg" alt="Échelle Nationale" onerror="this.src='[https://via.placeholder.com/500x320/1e293b/38bdf8?text=carte-nationale.jpg](https://via.placeholder.com/500x320/1e293b/38bdf8?text=carte-nationale.jpg)'">
-              <div class="img-tag"><span class="fr">Agrandir : Échelle Nationale</span><span class="en">Enlarge: National Scale</span></div>
-            </div>
-            <div class="img-item" onclick="zoomImage(this)">
-              <img src="Carte-Région.png" alt="Échelle Régionale" onerror="this.src='[https://via.placeholder.com/500x320/1e293b/38bdf8?text=Carte-Région.png](https://via.placeholder.com/500x320/1e293b/38bdf8?text=Carte-Région.png)'">
-              <div class="img-tag"><span class="fr">Agrandir : Échelle Régionale</span><span class="en">Enlarge: Regional Scale</span></div>
-            </div>
-            <div class="img-item" onclick="zoomImage(this)">
-              <img src="Carte-Varmie.png" alt="Échelle Locale" onerror="this.src='[https://via.placeholder.com/500x320/1e293b/38bdf8?text=Carte-Varmie.png](https://via.placeholder.com/500x320/1e293b/38bdf8?text=Carte-Varmie.png)'">
-              <div class="img-tag"><span class="fr">Agrandir : Échelle Locale</span><span class="en">Enlarge: Local Scale</span></div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <h2 class="fr" style="margin-top: 40px;">Publications & Engagements</h2>
-      <h2 class="en" style="margin-top: 40px;">Publications & Engagements</h2>
-      
-      <div class="engagement-grid">
-        <div class="engag-card fr">
-          <span class="engag-icon">🏛️</span>
-          <h3>Université de Varsovie</h3>
-          <p style="font-size: 14px; color: var(--dim);">Office pour la Culture Français</p>
-          <p style="font-size: 15px; margin-top: 10px;">Présentation d'ouvrages lors de séminaires de lecture scientifique (Août 2025).</p>
-        </div>
-        <div class="engag-card en">
-          <span class="engag-icon">🏛️</span>
-          <h3>University of Warsaw</h3>
-          <p style="font-size: 14px; color: var(--dim);">Office for French Culture</p>
-          <p style="font-size: 15px; margin-top: 10px;">Presentation of books at scientific reading seminars (August 2025).</p>
-        </div>
-
-        <div class="engag-card fr">
-          <span class="engag-icon">🤝</span>
-          <h3>Association Géodote</h3>
-          <p style="font-size: 14px; color: var(--dim);">Institut Français de Géopolitique</p>
-          <p style="font-size: 15px; margin-top: 10px;">Chargé des partenariats et relations extérieures (2025-2026).</p>
-        </div>
-        <div class="engag-card en">
-          <span class="engag-icon">🤝</span>
-          <h3>Geodote Association</h3>
-          <p style="font-size: 14px; color: var(--dim);">French Institute of Geopolitics</p>
-          <p style="font-size: 15px; margin-top: 10px;">Head of partnerships and external relations (2025-2026).</p>
-        </div>
-
-        <div class="engag-card fr">
-          <span class="engag-icon">🖋️</span>
-          <h3>Encyclopédie "666 Albums"</h3>
-          <p style="font-size: 14px; color: var(--dim);">Éditions du Nouveau Monde</p>
-          <p style="font-size: 15px; margin-top: 10px;">Rédaction d'une chronique d'album dans l'encyclopédie musicale.</p>
-          <a href="[https://www.nouveau-monde.net/catalogue/666-albums-metal-essentiels/](https://www.nouveau-monde.net/catalogue/666-albums-metal-essentiels/)" class="action-btn">Lien ↗</a>
-        </div>
-        <div class="engag-card en">
-          <span class="engag-icon">🖋️</span>
-          <h3>"666 Albums" Encyclopedia</h3>
-          <p style="font-size: 14px; color: var(--dim);">Nouveau Monde Publishing</p>
-          <p style="font-size: 15px; margin-top: 10px;">Writing an album review in the musical encyclopedia.</p>
-          <a href="[https://www.nouveau-monde.net/catalogue/666-albums-metal-essentiels/](https://www.nouveau-monde.net/catalogue/666-albums-metal-essentiels/)" class="action-btn">Link ↗</a>
-        </div>
-      </div>
-    </section>
-
-    <section id="skills" class="tab-pane">
-      <h2 class="fr">Expertises Techniques</h2>
-      <h2 class="en">Technical Expertise</h2>
-      
-      <div class="skills-grid">
-        <div class="skill-box fr"><strong>Analyse</strong>Géopolitique & OSINT</div>
-        <div class="skill-box en"><strong>Analysis</strong>Geopolitics & OSINT</div>
-        
-        <div class="skill-box fr"><strong>Cartographie</strong>QGIS & Illustrator</div>
-        <div class="skill-box en"><strong>Mapping</strong>QGIS & Illustrator</div>
-        
-        <div class="skill-box fr"><strong>Outils SIG</strong>ArcGIS / QGIS</div>
-        <div class="skill-box en"><strong>GIS Tools</strong>ArcGIS / QGIS</div>
-        
-        <div class="skill-box fr"><strong>Bureautique</strong>Suite Office</div>
-        <div class="skill-box en"><strong>Office Tools</strong>Office Suite</div>
-      </div>
-      
-      <h2 class="fr" style="margin-top: 40px;">Langues</h2>
-      <h2 class="en" style="margin-top: 40px;">Languages</h2>
-      
-      <div class="card">
-        <div class="lang-row fr"><span>Français</span><span style="color:var(--accent); font-weight:bold;">Maternelle</span></div>
-        <div class="lang-row en"><span>French</span><span style="color:var(--accent); font-weight:bold;">Native</span></div>
-        
-        <div class="lang-row fr"><span>Anglais</span><span style="color:var(--accent); font-weight:bold;">C2</span></div>
-        <div class="lang-row en"><span>English</span><span style="color:var(--accent); font-weight:bold;">C2</span></div>
-        
-        <div class="lang-row fr"><span>Polonais</span><span style="color:var(--accent); font-weight:bold;">B1</span></div>
-        <div class="lang-row en"><span>Polish</span><span style="color:var(--accent); font-weight:bold;">B1</span></div>
-        
-        <div class="lang-row fr" style="border:none;"><span>Espagnol</span><span style="color:var(--accent); font-weight:bold;">B1</span></div>
-        <div class="lang-row en" style="border:none;"><span>Spanish</span><span style="color:var(--accent); font-weight:bold;">B1</span></div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <p class="fr">© 2026 Nicolas Decroix | Analyste Géopolitique</p>
-    <p class="en">© 2026 Nicolas Decroix | Geopolitical Analyst</p>
-    <span class="legal-link fr" onclick="document.getElementById('rgpd-modal').style.display='block'">Politique de confidentialité & RGPD</span>
-    <span class="legal-link en" onclick="document.getElementById('rgpd-modal').style.display='block'">Privacy Policy & GDPR</span>
-  </footer>
-
-  <script>
-    // Navigation entre onglets
-    function switchTab(id) {
-      document.querySelectorAll('.tab-pane').forEach(p => {
-        p.classList.remove('active');
-        p.style.display = 'none';
-      });
-      document.querySelectorAll('.nav-btn').forEach(b => {
-        if(b.id !== 'langToggle') b.classList.remove('active');
-      });
-      const target = document.getElementById(id);
-      if(target) {
-        target.style.display = 'block';
-        setTimeout(() => target.classList.add('active'), 10);
-      }
-      const btn = Array.from(document.querySelectorAll('.nav-btn')).find(b => b.getAttribute('onclick') && b.getAttribute('onclick').includes(id));
-      if(btn) btn.classList.add('active');
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
-
-    // Fonction de Zoom Image
-    function zoomImage(element) {
-      const src = element.querySelector('img').src;
-      const lightbox = document.getElementById('lightbox');
-      const lightboxImg = document.getElementById('lightbox-img');
-      lightboxImg.src = src;
-      lightbox.style.display = 'flex';
-    }
-    
-    // Fonction de changement de langue
-    let currentLang = 'fr';
-    function toggleLanguage() {
-      currentLang = currentLang === 'fr' ? 'en' : 'fr';
-      
-      // Update body class for CSS
-      document.body.className = 'lang-' + currentLang;
-      document.documentElement.lang = currentLang;
-      
-      // Update HTML Title
-      document.title = currentLang === 'fr' 
-        ? "Nicolas Decroix | Portfolio Géopolitique" 
-        : "Nicolas Decroix | Geopolitical Portfolio";
-        
-      // Update button text
-      const toggleBtn = document.getElementById('langToggle');
-      if(currentLang === 'en') {
-        toggleBtn.innerHTML = '🇫🇷 FR';
-      } else {
-        toggleBtn.innerHTML = '🇺🇸 EN';
-      }
-    }
-  </script>
-  
-  <img src="[https://canarytokens.com/static/images/about/wuj08s71m6atboaqmcxjyzlld/logo.gif](https://canarytokens.com/static/images/about/wuj08s71m6atboaqmcxjyzlld/logo.gif)" style="display:none;" alt="logo-security">
-
-<style>
-    /* Style du lien en bas de page */
-    .footer-legal {
-        text-align: center;
-        font-size: 11px;
-        color: #888;
-        margin: 50px 0 20px 0;
-        font-family: sans-serif;
-        border-top: 1px solid #eee;
-        padding-top: 20px;
-    }
-    .legal-link {
-        text-decoration: underline;
-        cursor: pointer;
-        transition: color 0.2s;
-    }
-    .legal-link:hover { color: #333; }
-
-    /* Style de la fenêtre surgissante (Modal) */
-    #rgpd-modal {
-        display: none;
-        position: fixed;
-        z-index: 9999;
-        left: 0; top: 0; width: 100%; height: 100%;
-        background-color: rgba(0,0,0,0.6);
-        backdrop-filter: blur(3px);
-    }
-    .rgpd-content {
-        background-color: #fff;
-        margin: 5% auto;
-        padding: 30px;
-        width: 90%;
-        max-width: 600px;
-        border-radius: 8px;
-        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
-        color: #333;
-        line-height: 1.6;
-        font-family: sans-serif;
-    }
-    .rgpd-header { 
-        font-size: 18px; 
-        font-weight: bold; 
-        margin-bottom: 20px; 
-        border-bottom: 2px solid #f0f0f0;
-        padding-bottom: 10px;
-    }
-    .close-rgpd { 
-        float: right; 
-        cursor: pointer; 
-        font-size: 24px; 
-        font-weight: bold;
-        color: #aaa;
-    }
-    .close-rgpd:hover { color: #000; }
-</style>
-
-<div id="rgpd-modal">
-    <div class="rgpd-content">
-        <span class="close-rgpd" onclick="document.getElementById('rgpd-modal').style.display='none'">&times;</span>
-        <div class="rgpd-header">
-            <span class="fr">Informations relatives à la protection des données</span>
-            <span class="en">Data Protection Information</span>
-        </div>
-        
-        <div class="fr">
-            <p><strong>Responsable du site :</strong> Nicolas Decroix</p>
-            <p><strong>Hébergement :</strong> Ce site est hébergé par GitHub Pages (GitHub Inc., USA).</p>
-            
-            <hr style="border: 0; border-top: 1px solid #eee; margin: 20px 0;">
-            
-            <p><strong>Utilisation des données personnelles (RGPD) :</strong></p>
-            <p style="font-size: 14px;">Conformément au Règlement Général sur la Protection des Données et au titre du <em>Légitime Intérêt</em> (Art. 6.1.f du RGPD), ce site utilise un dispositif de surveillance technique passif (Canary Tokens).</p>
-            
-            <ul style="font-size: 13px; color: #fff; background: #000000; padding: 15px 35px; border-radius: 5px;">
-                <li><strong>Données :</strong> Adresse IP, type de navigateur et horodatage.</li>
-                <li><strong>Finalité :</strong> Diagnostic de sécurité, maintenance et protection contre les accès malveillants.</li>
-                <li><strong>Conservation :</strong> Les journaux de connexion sont supprimés après une période de 6 mois.</li>
-            </ul>
-            
-            <p style="font-size: 12px; color: #777;"><em>Note : Aucun cookie publicitaire n'est déposé. Vos données ne sont jamais cédées à des tiers.</em></p>
-        </div>
-
-        <div class="en">
-            <p><strong>Site Manager:</strong> Nicolas Decroix</p>
-            <p><strong>Hosting:</strong> This site is hosted by GitHub Pages (GitHub Inc., USA).</p>
-            
-            <hr style="border: 0; border-top: 1px solid #eee; margin: 20px 0;">
-            
-            <p><strong>Use of Personal Data (GDPR):</strong></p>
-            <p style="font-size: 14px;">In accordance with the General Data Protection Regulation and under <em>Legitimate Interest</em> (Art. 6.1.f of GDPR), this site uses a passive technical monitoring device (Canary Tokens).</p>
-            
-            <ul style="font-size: 13px; color: #fff; background: #000000; padding: 15px 35px; border-radius: 5px;">
-                <li><strong>Data:</strong> IP address, browser type, and timestamp.</li>
-                <li><strong>Purpose:</strong> Security diagnostics, maintenance, and protection against malicious access.</li>
-                <li><strong>Retention:</strong> Connection logs are deleted after a period of 6 months.</li>
-            </ul>
-            
-            <p style="font-size: 12px; color: #777;"><em>Note: No advertising cookies are used. Your data is never sold to or shared with third parties.</em></p>
-        </div>
-    </div>
-</div>
-
-<script>
-    // Fermer la fenêtre si on clique n'importe où en dehors de la boîte
-    window.onclick = function(event) {
-        var modal = document.getElementById('rgpd-modal');
-        if (event.target == modal) {
-            modal.style.display = "none";
-        }
-    }
-</script>
-</body>
-
-<html lang="fr" id="html-doc">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nicolas Decroix | Portfolio Géopolitique</title>
-  <style>
-    :root {
-      --bg: #0f172a;
-      --card: rgba(30, 41, 59, 0.95);
-      --accent: #38bdf8;
-      --text: #f1f5f9;
-      --dim: #94a3b8;
-      --border: rgba(51, 65, 85, 0.5);
-      --nav-h: 70px;
-    }
-
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    
-    body {
-      font-family: 'Segoe UI', system-ui, sans-serif;
-      background-color: var(--bg);
-      background-image: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.85)), url('20250217_141204.jpg');
-      background-attachment: fixed;
-      background-size: cover;
-      background-position: bottom center;
-      color: var(--text);
-      line-height: 1.6;
-      padding-top: var(--nav-h);
-    }
-
-    /* GESTION DES LANGUES */
-    body:not(.lang-en) .en { display: none !important; }
-    body.lang-en .fr { display: none !important; }
-
-    /* BARRE DU HAUT */
-    header {
-      position: fixed; top: 0; left: 0; width: 100%; height: var(--nav-h);
-      background: rgba(30, 41, 59, 0.3); 
-      backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border);
-      z-index: 1000; display: flex; justify-content: center;
-    }
-
-    nav { display: flex; gap: 10px; overflow-x: auto; padding: 0 15px; align-items: center; scrollbar-width: none; width: 100%; max-width: 1100px; }
-    nav::-webkit-scrollbar { display: none; }
-    
-    .nav-btn {
-      padding: 10px 18px; color: var(--dim); background: transparent;
-      border: 1px solid transparent; border-radius: 25px; font-size: 13px;
-      font-weight: 600; cursor: pointer; white-space: nowrap; transition: 0.3s;
-    }
-    .nav-btn.active { background: var(--accent); color: var(--bg); }
-
-    .lang-btn {
-      padding: 8px 16px; background: var(--border); color: var(--text);
-      border: 1px solid var(--accent); border-radius: 20px; font-size: 12px;
-      font-weight: bold; cursor: pointer; margin-left: auto; transition: 0.3s;
-      white-space: nowrap;
-    }
-    .lang-btn:hover { background: var(--accent); color: var(--bg); }
-
-    main { max-width: 1100px; margin: 0 auto; padding: 30px 20px; }
-    
-    .tab-pane { display: none; animation: fadeIn 0.4s ease; }
-    .tab-pane.active { display: block; }
-    @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
-
-    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 25px; margin-bottom: 25px; position: relative; backdrop-filter: blur(5px); }
-    h2 { font-size: 24px; margin-bottom: 20px; color: var(--accent); border-left: 4px solid var(--accent); padding-left: 15px; text-transform: uppercase; }
-    h3 { font-size: 19px; color: var(--text); margin-bottom: 5px; }
-    .date { font-size: 13px; color: var(--accent); font-weight: bold; display: block; margin-bottom: 12px; }
-    
-    ul { margin-left: 20px; margin-bottom: 15px; }
-    li { margin-bottom: 8px; font-size: 15px; color: var(--text); }
-
-    /* RECHERCHE VISUELS */
-    .memo-flex { display: flex; gap: 30px; flex-wrap: wrap; }
-    .memo-left { flex: 1.2; min-width: 320px; }
-    .memo-right { flex: 0.8; min-width: 300px; display: flex; flex-direction: column; gap: 15px; }
-
-    .pdf-box { width: 100%; height: 550px; border: 1px solid var(--border); border-radius: 8px; margin-top: 15px; background: #000; }
-    
-    .img-item { 
-      position: relative; border-radius: 10px; overflow: hidden; border: 2px solid var(--border); 
-      transition: 0.3s; display: block; cursor: zoom-in; 
-    }
-    .img-item:hover { border-color: var(--accent); transform: scale(1.02); }
-    .img-item img { width: 100%; height: 200px; object-fit: cover; display: block; background: #0f172a; }
-    .img-tag { position: absolute; bottom: 0; width: 100%; background: rgba(15, 23, 42, 0.9); color: white; font-size: 11px; padding: 6px; text-align: center; font-weight: bold; }
-
-    /* LIGHTBOX (SYSTEME DE ZOOM) */
-    #lightbox {
-      display: none; position: fixed; z-index: 2000; top: 0; left: 0; width: 100%; height: 100%;
-      background: rgba(15, 23, 42, 0.95); align-items: center; justify-content: center; cursor: zoom-out;
-    }
-    #lightbox img { max-width: 90%; max-height: 85%; border-radius: 8px; box-shadow: 0 0 30px rgba(0,0,0,0.5); border: 2px solid var(--accent); }
-    #lightbox .close { position: absolute; top: 20px; right: 30px; color: white; font-size: 40px; cursor: pointer; font-family: Arial; }
-
-    /* BLOCS ENGAGEMENTS */
-    .engagement-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-top: 20px; }
-    .engag-card { background: rgba(15, 23, 42, 0.6); border: 1px solid var(--border); border-radius: 10px; padding: 20px; transition: 0.3s; border-top: 3px solid var(--accent); }
-    .engag-card:hover { transform: translateY(-5px); border-color: var(--accent); }
-    .engag-icon { font-size: 24px; margin-bottom: 10px; display: block; }
-
-    .action-btn {
-      display: inline-block; padding: 10px 20px; background: var(--accent); color: var(--bg);
-      text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 14px; margin: 10px 0; transition: 0.3s;
-    }
-
-    .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-bottom: 30px; }
-    .skill-box { background: rgba(15, 23, 42, 0.6); border: 1px solid var(--border); padding: 15px; border-radius: 12px; text-align: center; }
-    .skill-box strong { display: block; margin-bottom: 5px; color: var(--accent); }
-    
-    .lang-row { display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid var(--border); }
-    .interest-tag { display: inline-block; padding: 5px 15px; background: var(--border); border-radius: 20px; margin: 5px; font-size: 14px; color: var(--dim); }
-
-    footer { text-align: center; padding: 60px 40px; color: var(--dim); font-size: 14px; border-top: 1px solid var(--border); background: rgba(15, 23, 42, 0.9); }
-
-    @media (max-width: 850px) {
-      .memo-flex { flex-direction: column; }
-      .memo-right { flex-direction: row; flex-wrap: wrap; }
-      .memo-right .img-item { flex: 1; min-width: 250px; }
-      h1 { font-size: 32px !important; }
-    }
   </style>
 </head>
 <body>
 
   <div id="lightbox" onclick="this.style.display='none'">
     <span class="close">&times;</span>
-    <img id="lightbox-img" src="" alt="Zoom">
+    <img id="lightbox-img" src="" alt="Vue agrandie">
   </div>
 
   <header>
     <nav>
-      <button class="nav-btn active" onclick="switchTab('home')">
-        <span class="fr">Présentation</span>
-        <span class="en">About Me</span>
-      </button>
-      <button class="nav-btn" onclick="switchTab('parcours')">
-        <span class="fr">Parcours & Expériences</span>
-        <span class="en">Background & Experience</span>
-      </button>
-      <button class="nav-btn" onclick="switchTab('recherche')">
-        <span class="fr">Recherche & Publications</span>
-        <span class="en">Research & Publications</span>
-      </button>
-      <button class="nav-btn" onclick="switchTab('skills')">
-        <span class="fr">Compétences</span>
-        <span class="en">Skills</span>
-      </button>
-      
-      <button class="lang-btn" id="lang-toggle" onclick="toggleLang()">🇬🇧 EN</button>
+      <button class="nav-btn active" onclick="switchTab('home')">Présentation</button>
+      <button class="nav-btn" onclick="switchTab('parcours')">Parcours & Expériences</button>
+      <button class="nav-btn" onclick="switchTab('recherche')">Recherche & Publications</button>
+      <button class="nav-btn" onclick="switchTab('skills')">Compétences</button>
     </nav>
   </header>
 
@@ -764,201 +133,20 @@
     <section id="home" class="tab-pane active">
       <div class="card" style="text-align: center; padding: 60px 30px;">
         <h1 style="font-size: 42px; color: var(--accent); margin-bottom: 10px;">Nicolas Decroix</h1>
-        <p class="fr" style="font-size: 22px; color: var(--dim); margin-bottom: 35px; font-weight: 300;">Analyse Géopolitique | Spécialisation Sécurité et Défense</p>
-        <p class="en" style="font-size: 22px; color: var(--dim); margin-bottom: 35px; font-weight: 300;">Geopolitical Analysis | Specialization in Security and Defense</p>
-        
-        <p class="fr" style="text-align: justify; max-width: 750px; margin: 0 auto; font-size: 18px; color: var(--text);">
+        <p style="font-size: 22px; color: var(--dim); margin-bottom: 35px; font-weight: 300;">Analyse Géopolitique | Spécialisation Sécurité et Défense</p>
+        <p style="text-align: justify; max-width: 750px; margin: 0 auto; font-size: 18px; color: var(--text);">
           Étudiant en Master à l'Institut Français de Géopolitique, je me spécialise dans la sécurité de l'espace OTAN. Mon expertise porte sur la militarisation du Flanc Est, l'intégration de l'Europe du Nord dans l'alliance et la sécurité en zone arctique.
         </p>
-        <p class="en" style="text-align: justify; max-width: 750px; margin: 0 auto; font-size: 18px; color: var(--text);">
-          Master's student at the French Institute of Geopolitics, I specialize in the security of the NATO area. My expertise focuses on the militarization of the Eastern Flank, the integration of Northern Europe into the alliance, and security in the Arctic zone.
-        </p>
-        
         <div style="margin-top: 45px;">
-          <a href="mailto:decroix.nicolasfrancois@gmail.com" class="action-btn fr">📩 Contactez-moi</a>
-          <a href="mailto:decroix.nicolasfrancois@gmail.com" class="action-btn en">📩 Contact me</a>
+          <a href="mailto:decroix.nicolasfrancois@gmail.com" class="action-btn">📩 Contactez-moi</a>
           <a href="https://www.linkedin.com/in/nicolas-decroix-816a10263/" target="_blank" class="action-btn" style="background: transparent; border: 1px solid var(--accent); color: var(--accent); margin-left: 10px;">🔗 LinkedIn</a>
         </div>
       </div>
     </section>
 
     <section id="parcours" class="tab-pane">
-      <h2 class="fr">Expériences Professionnelles</h2>
-      <h2 class="en">Professional Experience</h2>
-    
-<html lang="fr">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nicolas Decroix | Portfolio Géopolitique</title>
-  <style>
-    :root {
-      --bg: #0f172a;
-      --card: rgba(30, 41, 59, 0.95);
-      --accent: #38bdf8;
-      --text: #f1f5f9;
-      --dim: #94a3b8;
-      --border: rgba(51, 65, 85, 0.5);
-      --nav-h: 70px;
-    }
-
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    
-    body {
-      font-family: 'Segoe UI', system-ui, sans-serif;
-      background-color: var(--bg);
-      background-image: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.85)), url('20250217_141204.jpg');
-      background-attachment: fixed;
-      background-size: cover;
-      background-position: bottom center;
-      color: var(--text);
-      line-height: 1.6;
-      padding-top: var(--nav-h);
-    }
-
-    /* BARRE DU HAUT */
-    header {
-      position: fixed; top: 0; left: 0; width: 100%; height: var(--nav-h);
-      background: rgba(30, 41, 59, 0.3); 
-      backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border);
-      z-index: 1000; display: flex; justify-content: center;
-    }
-
-    nav { display: flex; gap: 10px; overflow-x: auto; padding: 0 15px; align-items: center; scrollbar-width: none; width: 100%; max-width: 1100px; }
-    nav::-webkit-scrollbar { display: none; }
-    
-    .nav-btn {
-      padding: 10px 18px; color: var(--dim); background: transparent;
-      border: 1px solid transparent; border-radius: 25px; font-size: 13px;
-      font-weight: 600; cursor: pointer; white-space: nowrap; transition: 0.3s;
-    }
-    .nav-btn.active { background: var(--accent); color: var(--bg); }
-
-    main { max-width: 1100px; margin: 0 auto; padding: 30px 20px; }
-    
-    .tab-pane { display: none; animation: fadeIn 0.4s ease; }
-    .tab-pane.active { display: block; }
-    @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
-
-    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 25px; margin-bottom: 25px; position: relative; backdrop-filter: blur(5px); }
-    h2 { font-size: 24px; margin-bottom: 20px; color: var(--accent); border-left: 4px solid var(--accent); padding-left: 15px; text-transform: uppercase; }
-    h3 { font-size: 19px; color: var(--text); margin-bottom: 5px; }
-    .date { font-size: 13px; color: var(--accent); font-weight: bold; display: block; margin-bottom: 12px; }
-    
-    ul { margin-left: 20px; margin-bottom: 15px; }
-    li { margin-bottom: 8px; font-size: 15px; color: var(--text); }
-
-    /* RECHERCHE VISUELS */
-    .memo-flex { display: flex; gap: 30px; flex-wrap: wrap; }
-    .memo-left { flex: 1.2; min-width: 320px; }
-    .memo-right { flex: 0.8; min-width: 300px; display: flex; flex-direction: column; gap: 15px; }
-
-    .pdf-box { width: 100%; height: 550px; border: 1px solid var(--border); border-radius: 8px; margin-top: 15px; background: #000; }
-    
-    .img-item { 
-      position: relative; border-radius: 10px; overflow: hidden; border: 2px solid var(--border); 
-      transition: 0.3s; display: block; cursor: zoom-in; 
-    }
-    .img-item:hover { border-color: var(--accent); transform: scale(1.02); }
-    .img-item img { width: 100%; height: 200px; object-fit: cover; display: block; background: #0f172a; }
-    .img-tag { position: absolute; bottom: 0; width: 100%; background: rgba(15, 23, 42, 0.9); color: white; font-size: 11px; padding: 6px; text-align: center; font-weight: bold; }
-
-    /* LIGHTBOX (SYSTEME DE ZOOM) */
-    #lightbox {
-      display: none; position: fixed; z-index: 2000; top: 0; left: 0; width: 100%; height: 100%;
-      background: rgba(15, 23, 42, 0.95); align-items: center; justify-content: center; cursor: zoom-out;
-    }
-    #lightbox img { max-width: 90%; max-height: 85%; border-radius: 8px; box-shadow: 0 0 30px rgba(0,0,0,0.5); border: 2px solid var(--accent); }
-    #lightbox .close { position: absolute; top: 20px; right: 30px; color: white; font-size: 40px; cursor: pointer; font-family: Arial; }
-
-    /* BLOCS ENGAGEMENTS */
-    .engagement-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-top: 20px; }
-    .engag-card { background: rgba(15, 23, 42, 0.6); border: 1px solid var(--border); border-radius: 10px; padding: 20px; transition: 0.3s; border-top: 3px solid var(--accent); }
-    .engag-card:hover { transform: translateY(-5px); border-color: var(--accent); }
-    .engag-icon { font-size: 24px; margin-bottom: 10px; display: block; }
-
-    .action-btn {
-      display: inline-block; padding: 10px 20px; background: var(--accent); color: var(--bg);
-      text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 14px; margin: 10px 0; transition: 0.3s;
-    }
-
-    .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-bottom: 30px; }
-    .skill-box { background: rgba(15, 23, 42, 0.6); border: 1px solid var(--border); padding: 15px; border-radius: 12px; text-align: center; }
-    .skill-box strong { display: block; margin-bottom: 5px; color: var(--accent); }
-    
-    .lang-row { display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid var(--border); }
-    .interest-tag { display: inline-block; padding: 5px 15px; background: var(--border); border-radius: 20px; margin: 5px; font-size: 14px; color: var(--dim); }
-
-    footer { text-align: center; padding: 60px 40px; color: var(--dim); font-size: 14px; border-top: 1px solid var(--border); background: rgba(15, 23, 42, 0.9); }
-
-    @media (max-width: 850px) {
-      .memo-flex { flex-direction: column; }
-      .memo-right { flex-direction: row; flex-wrap: wrap; }
-      .memo-right .img-item { flex: 1; min-width: 250px; }
-      h1 { font-size: 32px !important; }
-    }
-
-    /* GESTION DES LANGUES */
-    .lang-en .fr { display: none !important; }
-    .lang-fr .en { display: none !important; }
-  </style>
-</head>
-<body class="lang-fr">
-
-  <div id="lightbox" onclick="this.style.display='none'">
-    <span class="close">&times;</span>
-    <img id="lightbox-img" src="" alt="Vue agrandie / Zoomed view">
-  </div>
-
-  <header>
-    <nav>
-      <button class="nav-btn active" onclick="switchTab('home')">
-        <span class="fr">Présentation</span><span class="en">Overview</span>
-      </button>
-      <button class="nav-btn" onclick="switchTab('parcours')">
-        <span class="fr">Parcours & Expériences</span><span class="en">Background & Experience</span>
-      </button>
-      <button class="nav-btn" onclick="switchTab('recherche')">
-        <span class="fr">Recherche & Publications</span><span class="en">Research & Publications</span>
-      </button>
-      <button class="nav-btn" onclick="switchTab('skills')">
-        <span class="fr">Compétences</span><span class="en">Skills</span>
-      </button>
-      
-      <!-- BOUTON DE TRADUCTION -->
-      <button id="langToggle" class="nav-btn" onclick="toggleLanguage()" style="margin-left: auto; border: 1px solid var(--accent); color: var(--accent);">🇺🇸 EN</button>
-    </nav>
-  </header>
-
-  <main>
-    <section id="home" class="tab-pane active">
-      <div class="card" style="text-align: center; padding: 60px 30px;">
-        <h1 style="font-size: 42px; color: var(--accent); margin-bottom: 10px;">Nicolas Decroix</h1>
-        <p class="fr" style="font-size: 22px; color: var(--dim); margin-bottom: 35px; font-weight: 300;">Analyse Géopolitique | Spécialisation Sécurité et Défense</p>
-        <p class="en" style="font-size: 22px; color: var(--dim); margin-bottom: 35px; font-weight: 300;">Geopolitical Analysis | Security & Defense Specialization</p>
-        
-        <p class="fr" style="text-align: justify; max-width: 750px; margin: 0 auto; font-size: 18px; color: var(--text);">
-          Étudiant en Master à l'Institut Français de Géopolitique, je me spécialise dans la sécurité de l'espace OTAN. Mon expertise porte sur la militarisation du Flanc Est, l'intégration de l'Europe du Nord dans l'alliance et la sécurité en zone arctique.
-        </p>
-        <p class="en" style="text-align: justify; max-width: 750px; margin: 0 auto; font-size: 18px; color: var(--text);">
-          Master's student at the French Institute of Geopolitics, specializing in the security of the NATO area. My expertise covers the militarization of the Eastern Flank, the integration of Northern Europe into the alliance, and security in the Arctic region.
-        </p>
-
-        <div style="margin-top: 45px;">
-          <a href="mailto:decroix.nicolasfrancois@gmail.com" class="action-btn">
-            <span class="fr">📩 Contactez-moi</span><span class="en">📩 Contact Me</span>
-          </a>
-          <a href="[https://www.linkedin.com/in/nicolas-decroix-816a10263/](https://www.linkedin.com/in/nicolas-decroix-816a10263/)" target="_blank" class="action-btn" style="background: transparent; border: 1px solid var(--accent); color: var(--accent); margin-left: 10px;">🔗 LinkedIn</a>
-        </div>
-      </div>
-    </section>
-
-    <section id="parcours" class="tab-pane">
-      <h2 class="fr">Expériences Professionnelles</h2>
-      <h2 class="en">Professional Experience</h2>
-
-      <div class="card fr">
+      <h2>Expériences Professionnelles</h2>
+      <div class="card">
         <span class="date">Nov. 2024 — Présent</span>
         <h3>Student Assistant to the Secretary General</h3>
         <p>European Reform Universities Alliance (ERUA) - Paris-VIII</p>
@@ -973,23 +161,8 @@
           <li>Veille sur les évènements européens du secteur de l’éducation </li>
         </ul>
       </div>
-      <div class="card en">
-        <span class="date">Nov. 2024 — Present</span>
-        <h3>Student Assistant to the Secretary General</h3>
-        <p>European Reform Universities Alliance (ERUA) - Paris-VIII</p>
-        <hr>
-        <br>
-        <ul>
-          <li>Analytical reports on European education documents for the Secretary General.</li>
-          <li>Creation of presentations and steering committee workshops.</li>
-          <li>Quality assurance and alliance impact analysis.</li>
-          <li>Organization and compliance verification of the alliance's collaborative databases.</li>
-          <li>Meetings and deliverables entirely in English for European partners.</li>
-          <li>Monitoring of European events in the education sector.</li>
-        </ul>
-      </div>
 
-      <div class="card fr">
+      <div class="card">
         <span class="date">Juin — Août 2023</span>
         <h3>Stagiaire Recherche</h3>
         <p>CNRS - Programme 13-Novembre & Équipex MATRICE</p>
@@ -1001,20 +174,8 @@
           <li>Respect des protocoles et de la clause de confidentialité.</li>
         </ul>
       </div>
-      <div class="card en">
-        <span class="date">June — August 2023</span>
-        <h3>Research Intern</h3>
-        <p>CNRS - 13-Novembre Program & Equipex MATRICE</p>
-        <hr>
-        <br>
-        <ul>
-          <li>Transcription of testimonies from victims of the 2015 attacks in France (13-Novembre program) and French deportees (MATRICE).</li>
-          <li>Follow-up of the transcription vade mecum.</li>
-          <li>Compliance with protocols and confidentiality clauses.</li>
-        </ul>
-      </div>
 
-      <div class="card fr">
+      <div class="card">
         <span class="date">Juillet — Août 2022</span>
         <h3>Stagiaire au service Urbanisme</h3>
         <p>Mairie de Caluire-et-Cuire, France</p>
@@ -1026,52 +187,24 @@
           <li>Utilisation opérationnelle des systèmes d'information géographique (ArcGIS, QGIS).</li>
         </ul>
       </div>
-      <div class="card en">
-        <span class="date">July — August 2022</span>
-        <h3>Urban Planning Intern</h3>
-        <p>Caluire-et-Cuire City Hall, France</p>
-        <hr>
-        <br>
-        <ul>
-          <li>Feasibility study for the implementation of solar energy production methods at the municipal level.</li>
-          <li>Drafting of synthesis notes and analysis reports for the Mayor.</li>
-          <li>Operational use of Geographic Information Systems (ArcGIS, QGIS).</li>
-        </ul>
-      </div>
 
-      <h2 class="fr" style="margin-top: 40px;">Cursus Académique</h2>
-      <h2 class="en" style="margin-top: 40px;">Academic Background</h2>
-      
-      <div class="card fr">
+      <h2 style="margin-top: 40px;">Cursus Académique</h2>
+      <div class="card">
         <span class="date">2024 — 2026</span>
         <h3>Master de Géopolitique - Spécialisation Nouveaux Acteurs</h3>
         <p>Institut Français de Géopolitique (IFG) - Université Paris-VIII</p>
         <p style="font-size: 14px; margin-top: 5px; color: var(--dim);">Master 1 : Mémoire sur la militarisation de la frontière russo-polonaise (17/20).</p>
       </div>
-      <div class="card en">
-        <span class="date">2024 — 2026</span>
-        <h3>Master's in Geopolitics - Emerging Actors Specialization</h3>
-        <p>French Institute of Geopolitics (IFG) - Paris-VIII University</p>
-        <p style="font-size: 14px; margin-top: 5px; color: var(--dim);">Master 1: Thesis on the militarization of the Russian-Polish border (17/20).</p>
-      </div>
-
-      <div class="card fr">
+      <div class="card">
         <span class="date">2021 — 2024</span>
         <h3>Double Licence Histoire & Géographie</h3>
         <p>Université Jean Moulin Lyon-III | <strong>Mention Bien aux deux licences</strong></p>
       </div>
-      <div class="card en">
-        <span class="date">2021 — 2024</span>
-        <h3>Dual Bachelor's Degree in History & Geography</h3>
-        <p>Jean Moulin Lyon-III University | <strong>Graduated with Honors in both degrees</strong></p>
-      </div>
     </section>
 
     <section id="recherche" class="tab-pane">
-      <h2 class="fr">Recherches en cours</h2>
-      <h2 class="en">Current Research</h2>
-      
-      <div class="card fr" style="border-left: 5px solid var(--accent);">
+      <h2>Recherches en cours</h2>
+      <div class="card" style="border-left: 5px solid var(--accent);">
         <span class="date">2025 — 2026</span>
         <h3>Mémoire de Master 2 (En préparation)</h3>
         <p style="font-size: 18px; font-weight: bold; margin-bottom: 10px;">"La sécuritisation de l'Arctique finlandais : d'un espace périphérique à un espace stratégique"</p>
@@ -1080,147 +213,83 @@
           Analyse de l'évolution des infrastructures militaires et de la posture de défense finlandaise dans l'Arctique suite à l'adhésion à l'OTAN.
         </p>
       </div>
-      <div class="card en" style="border-left: 5px solid var(--accent);">
-        <span class="date">2025 — 2026</span>
-        <h3>Master 2 Thesis (In preparation)</h3>
-        <p style="font-size: 18px; font-weight: bold; margin-bottom: 10px;">"The securitization of the Finnish Arctic: from a peripheral area to a strategic space"</p>
-        <p style="font-size: 15px; font-weight: bold; color: var(--accent); margin-bottom: 10px;">Field research: May-June 2026</p>
-        <p style="font-size: 15px; color: var(--dim); text-align: justify;">
-          Analysis of the evolution of military infrastructure and the Finnish defense posture in the Arctic following NATO accession.
-        </p>
-      </div>
 
-      <h2 class="fr" style="margin-top: 40px;">Travaux de Recherche Terminés</h2>
-      <h2 class="en" style="margin-top: 40px;">Completed Research</h2>
-      
+      <h2 style="margin-top: 40px;">Travaux de Recherche Terminés</h2>
       <div class="card">
         <div class="memo-flex">
           <div class="memo-left">
-            <h3 class="fr">Mémoire de Master 1 (17/20)</h3>
-            <h3 class="en">Master 1 Thesis (17/20)</h3>
-            
-            <p class="fr" style="margin-bottom: 12px;"><em>"La Pologne et l'exclave de Kaliningrad : Projet Bouclier Oriental et nouvelles réalités frontalières"</em></p>
-            <p class="en" style="margin-bottom: 12px;"><em>"Poland and the Kaliningrad Exclave: The Eastern Shield Project and new border realities"</em></p>
-            
-            <p class="fr" style="font-size: 14px; text-align: justify; color: var(--dim); margin-bottom: 15px;">
+            <h3>Mémoire de Master 1 (17/20)</h3>
+            <p style="margin-bottom: 12px;"><em>"La Pologne et l'exclave de Kaliningrad : Projet Bouclier Oriental et nouvelles réalités frontalières"</em></p>
+            <p style="font-size: 14px; text-align: justify; color: var(--dim); margin-bottom: 15px;">
               Ce travail documente une visite scientifique à l'Université d'Olsztyn (Pologne), et détaille mes échanges directs avec les chercheurs locaux.
             </p>
-            <p class="en" style="font-size: 14px; text-align: justify; color: var(--dim); margin-bottom: 15px;">
-              This work documents a scientific visit to the University of Olsztyn (Poland), and details my direct exchanges with local researchers.
-            </p>
-
-            <a href="[https://wns.uwm.edu.pl/inp/wizyta-naukowa-studenta-z-francji](https://wns.uwm.edu.pl/inp/wizyta-naukowa-studenta-z-francji)" target="_blank" class="action-btn fr" style="padding: 8px 15px; font-size: 12px;">Article de terrain ↗</a>
-            <a href="[https://wns.uwm.edu.pl/inp/wizyta-naukowa-studenta-z-francji](https://wns.uwm.edu.pl/inp/wizyta-naukowa-studenta-z-francji)" target="_blank" class="action-btn en" style="padding: 8px 15px; font-size: 12px;">Field article ↗</a>
-            
-            <iframe class="pdf-box" src="[https://drive.google.com/file/d/1KI3QPWhbhCqFfbSOaPWnPU9seGUteCB0/preview](https://drive.google.com/file/d/1KI3QPWhbhCqFfbSOaPWnPU9seGUteCB0/preview)"></iframe>
+            <a href="http://wns.uwm.edu.pl/inp/wizyta-naukowa-studenta-z-francji" target="_blank" class="action-btn" style="padding: 8px 15px; font-size: 12px;">Article de terrain ↗</a>
+            <iframe class="pdf-box" src="https://drive.google.com/file/d/1KI3QPWhbhCqFfbSOaPWnPU9seGUteCB0/preview"></iframe>
           </div>
 
           <div class="memo-right">
             <div class="img-item" onclick="zoomImage(this)">
-              <img src="carte-nationale.jpg" alt="Échelle Nationale" onerror="this.src='[https://via.placeholder.com/500x320/1e293b/38bdf8?text=carte-nationale.jpg](https://via.placeholder.com/500x320/1e293b/38bdf8?text=carte-nationale.jpg)'">
-              <div class="img-tag"><span class="fr">Agrandir : Échelle Nationale</span><span class="en">Enlarge: National Scale</span></div>
+              <img src="carte-nationale.jpg" alt="Échelle Nationale" onerror="this.src='https://via.placeholder.com/500x320/1e293b/38bdf8?text=carte-nationale.jpg'">
+              <div class="img-tag">Agrandir : Échelle Nationale</div>
             </div>
             <div class="img-item" onclick="zoomImage(this)">
-              <img src="Carte-Région.png" alt="Échelle Régionale" onerror="this.src='[https://via.placeholder.com/500x320/1e293b/38bdf8?text=Carte-Région.png](https://via.placeholder.com/500x320/1e293b/38bdf8?text=Carte-Région.png)'">
-              <div class="img-tag"><span class="fr">Agrandir : Échelle Régionale</span><span class="en">Enlarge: Regional Scale</span></div>
+              <img src="Carte-Région.png" alt="Échelle Régionale" onerror="this.src='https://via.placeholder.com/500x320/1e293b/38bdf8?text=Carte-Région.png'">
+              <div class="img-tag">Agrandir : Échelle Régionale</div>
             </div>
             <div class="img-item" onclick="zoomImage(this)">
-              <img src="Carte-Varmie.png" alt="Échelle Locale" onerror="this.src='[https://via.placeholder.com/500x320/1e293b/38bdf8?text=Carte-Varmie.png](https://via.placeholder.com/500x320/1e293b/38bdf8?text=Carte-Varmie.png)'">
-              <div class="img-tag"><span class="fr">Agrandir : Échelle Locale</span><span class="en">Enlarge: Local Scale</span></div>
+              <img src="Carte-Varmie.png" alt="Échelle Locale" onerror="this.src='https://via.placeholder.com/500x320/1e293b/38bdf8?text=Carte-Varmie.png'">
+              <div class="img-tag">Agrandir : Échelle Locale</div>
             </div>
           </div>
         </div>
       </div>
 
-      <h2 class="fr" style="margin-top: 40px;">Publications & Engagements</h2>
-      <h2 class="en" style="margin-top: 40px;">Publications & Engagements</h2>
-      
+      <h2 style="margin-top: 40px;">Publications & Engagements</h2>
       <div class="engagement-grid">
-        <div class="engag-card fr">
+        <div class="engag-card">
           <span class="engag-icon">🏛️</span>
           <h3>Université de Varsovie</h3>
-          <p style="font-size: 14px; color: var(--dim);">Centre de civilisation française et d’études francophones</p>
+          <p style="font-size: 14px; color: var(--dim);">Office pour la Culture Français</p>
           <p style="font-size: 15px; margin-top: 10px;">Présentation d'ouvrages lors de séminaires de lecture scientifique (Août 2025).</p>
         </div>
-        <div class="engag-card en">
-          <span class="engag-icon">🏛️</span>
-          <h3>University of Warsaw</h3>
-          <p style="font-size: 14px; color: var(--dim);">Center of French Civilisation and French Studies</p>
-          <p style="font-size: 15px; margin-top: 10px;">Presentation of books at scientific reading seminars (August 2025).</p>
-        </div>
-
-        <div class="engag-card fr">
+        <div class="engag-card">
           <span class="engag-icon">🤝</span>
           <h3>Association Géodote</h3>
           <p style="font-size: 14px; color: var(--dim);">Institut Français de Géopolitique</p>
           <p style="font-size: 15px; margin-top: 10px;">Chargé des partenariats et relations extérieures (2025-2026).</p>
         </div>
-        <div class="engag-card en">
-          <span class="engag-icon">🤝</span>
-          <h3>Geodote Association</h3>
-          <p style="font-size: 14px; color: var(--dim);">French Institute of Geopolitics</p>
-          <p style="font-size: 15px; margin-top: 10px;">Head of partnerships and external relations (2025-2026).</p>
-        </div>
-
-        <div class="engag-card fr">
+        <div class="engag-card">
           <span class="engag-icon">🖋️</span>
           <h3>Encyclopédie "666 Albums"</h3>
           <p style="font-size: 14px; color: var(--dim);">Éditions du Nouveau Monde</p>
           <p style="font-size: 15px; margin-top: 10px;">Rédaction d'une chronique d'album dans l'encyclopédie musicale.</p>
-          <a href="[https://www.nouveau-monde.net/catalogue/666-albums-metal-essentiels/](https://www.nouveau-monde.net/catalogue/666-albums-metal-essentiels/)" class="action-btn">Lien ↗</a>
-        </div>
-        <div class="engag-card en">
-          <span class="engag-icon">🖋️</span>
-          <h3>"666 Albums" Encyclopedia</h3>
-          <p style="font-size: 14px; color: var(--dim);">Nouveau Monde Publishing</p>
-          <p style="font-size: 15px; margin-top: 10px;">Writing an album review in the musical encyclopedia.</p>
-          <a href="[https://www.nouveau-monde.net/catalogue/666-albums-metal-essentiels/](https://www.nouveau-monde.net/catalogue/666-albums-metal-essentiels/)" class="action-btn">Link ↗</a>
+          <a href="https://www.nouveau-monde.net/catalogue/666-albums-metal-essentiels/" class="action-btn">Lien ↗</a>
         </div>
       </div>
     </section>
 
     <section id="skills" class="tab-pane">
-      <h2 class="fr">Expertises Techniques</h2>
-      <h2 class="en">Technical Expertise</h2>
-      
+      <h2>Expertises Techniques</h2>
       <div class="skills-grid">
-        <div class="skill-box fr"><strong>Analyse</strong>Géopolitique & OSINT</div>
-        <div class="skill-box en"><strong>Analysis</strong>Geopolitics & OSINT</div>
-        
-        <div class="skill-box fr"><strong>Cartographie</strong>QGIS & Illustrator</div>
-        <div class="skill-box en"><strong>Mapping</strong>QGIS & Illustrator</div>
-        
-        <div class="skill-box fr"><strong>Outils SIG</strong>ArcGIS / QGIS</div>
-        <div class="skill-box en"><strong>GIS Tools</strong>ArcGIS / QGIS</div>
-        
-        <div class="skill-box fr"><strong>Bureautique</strong>Suite Office</div>
-        <div class="skill-box en"><strong>Office Tools</strong>Office Suite</div>
+        <div class="skill-box"><strong>Analyse</strong>Géopolitique & OSINT</div>
+        <div class="skill-box"><strong>Cartographie</strong>QGIS & Illustrator</div>
+        <div class="skill-box"><strong>Outils SIG</strong>ArcGIS / QGIS</div>
+        <div class="skill-box"><strong>Bureautique</strong>Suite Office</div>
       </div>
-      
-      <h2 class="fr" style="margin-top: 40px;">Langues</h2>
-      <h2 class="en" style="margin-top: 40px;">Languages</h2>
-      
+ <img src="http://canarytokens.com/static/images/about/wuj08s71m6atboaqmcxjyzlld/logo.gif" style="display:none;" alt="web-analytics">
+      <h2 style="margin-top: 40px;">Langues</h2>
       <div class="card">
-        <div class="lang-row fr"><span>Français</span><span style="color:var(--accent); font-weight:bold;">Maternelle</span></div>
-        <div class="lang-row en"><span>French</span><span style="color:var(--accent); font-weight:bold;">Native</span></div>
-        
-        <div class="lang-row fr"><span>Anglais</span><span style="color:var(--accent); font-weight:bold;">C2</span></div>
-        <div class="lang-row en"><span>English</span><span style="color:var(--accent); font-weight:bold;">C2</span></div>
-        
-        <div class="lang-row fr"><span>Polonais</span><span style="color:var(--accent); font-weight:bold;">B1</span></div>
-        <div class="lang-row en"><span>Polish</span><span style="color:var(--accent); font-weight:bold;">B1</span></div>
-        
-        <div class="lang-row fr" style="border:none;"><span>Espagnol</span><span style="color:var(--accent); font-weight:bold;">B1</span></div>
-        <div class="lang-row en" style="border:none;"><span>Spanish</span><span style="color:var(--accent); font-weight:bold;">B1</span></div>
+        <div class="lang-row"><span>Français</span><span style="color:var(--accent); font-weight:bold;">Maternelle</span></div>
+        <div class="lang-row"><span>Anglais</span><span style="color:var(--accent); font-weight:bold;">C2</span></div>
+        <div class="lang-row"><span>Polonais</span><span style="color:var(--accent); font-weight:bold;">B1</span></div>
+        <div class="lang-row" style="border:none;"><span>Espagnol</span><span style="color:var(--accent); font-weight:bold;">B1</span></div>
       </div>
     </section>
   </main>
 
   <footer>
-    <p class="fr">© 2026 Nicolas Decroix | Analyste Géopolitique</p>
-    <p class="en">© 2026 Nicolas Decroix | Geopolitical Analyst</p>
-    <span class="legal-link fr" onclick="document.getElementById('rgpd-modal').style.display='block'">Politique de confidentialité & RGPD</span>
-    <span class="legal-link en" onclick="document.getElementById('rgpd-modal').style.display='block'">Privacy Policy & GDPR</span>
+    <p>© 2026 Nicolas Decroix | Analyste Géopolitique</p>
+     <span class="legal-link" onclick="document.getElementById('rgpd-modal').style.display='block'">Politique de confidentialité & RGPD</span>
   </footer>
 
   <script>
@@ -1230,15 +299,13 @@
         p.classList.remove('active');
         p.style.display = 'none';
       });
-      document.querySelectorAll('.nav-btn').forEach(b => {
-        if(b.id !== 'langToggle') b.classList.remove('active');
-      });
+      document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
       const target = document.getElementById(id);
       if(target) {
         target.style.display = 'block';
         setTimeout(() => target.classList.add('active'), 10);
       }
-      const btn = Array.from(document.querySelectorAll('.nav-btn')).find(b => b.getAttribute('onclick') && b.getAttribute('onclick').includes(id));
+      const btn = Array.from(document.querySelectorAll('.nav-btn')).find(b => b.getAttribute('onclick').includes(id));
       if(btn) btn.classList.add('active');
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
@@ -1251,33 +318,9 @@
       lightboxImg.src = src;
       lightbox.style.display = 'flex';
     }
-    
-    // Fonction de changement de langue
-    let currentLang = 'fr';
-    function toggleLanguage() {
-      currentLang = currentLang === 'fr' ? 'en' : 'fr';
-      
-      // Update body class for CSS
-      document.body.className = 'lang-' + currentLang;
-      document.documentElement.lang = currentLang;
-      
-      // Update HTML Title
-      document.title = currentLang === 'fr' 
-        ? "Nicolas Decroix | Portfolio Géopolitique" 
-        : "Nicolas Decroix | Geopolitical Portfolio";
-        
-      // Update button text
-      const toggleBtn = document.getElementById('langToggle');
-      if(currentLang === 'en') {
-        toggleBtn.innerHTML = '🇫🇷 FR';
-      } else {
-        toggleBtn.innerHTML = '🇺🇸 EN';
-      }
-    }
+   
   </script>
-  
-  <img src="[https://canarytokens.com/static/images/about/wuj08s71m6atboaqmcxjyzlld/logo.gif](https://canarytokens.com/static/images/about/wuj08s71m6atboaqmcxjyzlld/logo.gif)" style="display:none;" alt="logo-security">
-
+  <img src="https://canarytokens.com/static/images/about/wuj08s71m6atboaqmcxjyzlld/logo.gif" style="display:none;" alt="logo-security">
 <style>
     /* Style du lien en bas de page */
     .footer-legal {
@@ -1337,46 +380,23 @@
 <div id="rgpd-modal">
     <div class="rgpd-content">
         <span class="close-rgpd" onclick="document.getElementById('rgpd-modal').style.display='none'">&times;</span>
-        <div class="rgpd-header">
-            <span class="fr">Informations relatives à la protection des données</span>
-            <span class="en">Data Protection Information</span>
-        </div>
+        <div class="rgpd-header">Informations relatives à la protection des données</div>
         
-        <div class="fr">
-            <p><strong>Responsable du site :</strong> Nicolas Decroix</p>
-            <p><strong>Hébergement :</strong> Ce site est hébergé par GitHub Pages (GitHub Inc., USA).</p>
-            
-            <hr style="border: 0; border-top: 1px solid #eee; margin: 20px 0;">
-            
-            <p><strong>Utilisation des données personnelles (RGPD) :</strong></p>
-            <p style="font-size: 14px;">Conformément au Règlement Général sur la Protection des Données et au titre du <em>Légitime Intérêt</em> (Art. 6.1.f du RGPD), ce site utilise un dispositif de surveillance technique passif (Canary Tokens).</p>
-            
-            <ul style="font-size: 13px; color: #fff; background: #000000; padding: 15px 35px; border-radius: 5px;">
-                <li><strong>Données :</strong> Adresse IP, type de navigateur et horodatage.</li>
-                <li><strong>Finalité :</strong> Diagnostic de sécurité, maintenance et protection contre les accès malveillants.</li>
-                <li><strong>Conservation :</strong> Les journaux de connexion sont supprimés après une période de 6 mois.</li>
-            </ul>
-            
-            <p style="font-size: 12px; color: #777;"><em>Note : Aucun cookie publicitaire n'est déposé. Vos données ne sont jamais cédées à des tiers.</em></p>
-        </div>
-
-        <div class="en">
-            <p><strong>Site Manager:</strong> Nicolas Decroix</p>
-            <p><strong>Hosting:</strong> This site is hosted by GitHub Pages (GitHub Inc., USA).</p>
-            
-            <hr style="border: 0; border-top: 1px solid #eee; margin: 20px 0;">
-            
-            <p><strong>Use of Personal Data (GDPR):</strong></p>
-            <p style="font-size: 14px;">In accordance with the General Data Protection Regulation and under <em>Legitimate Interest</em> (Art. 6.1.f of GDPR), this site uses a passive technical monitoring device (Canary Tokens).</p>
-            
-            <ul style="font-size: 13px; color: #fff; background: #000000; padding: 15px 35px; border-radius: 5px;">
-                <li><strong>Data:</strong> IP address, browser type, and timestamp.</li>
-                <li><strong>Purpose:</strong> Security diagnostics, maintenance, and protection against malicious access.</li>
-                <li><strong>Retention:</strong> Connection logs are deleted after a period of 6 months.</li>
-            </ul>
-            
-            <p style="font-size: 12px; color: #777;"><em>Note: No advertising cookies are used. Your data is never sold to or shared with third parties.</em></p>
-        </div>
+        <p><strong>Responsable du site :</strong> Nicolas Decroix</p>
+        <p><strong>Hébergement :</strong> Ce site est hébergé par GitHub Pages (GitHub Inc., USA).</p>
+        
+        <hr style="border: 0; border-top: 1px solid #eee; margin: 20px 0;">
+        
+        <p><strong>Utilisation des données personnelles (RGPD) :</strong></p>
+        <p style="font-size: 14px;">Conformément au Règlement Général sur la Protection des Données et au titre du <em>Légitime Intérêt</em> (Art. 6.1.f du RGPD), ce site utilise un dispositif de surveillance technique passif (Canary Tokens).</p>
+        
+        <ul style="font-size: 13px; color: #000; background: #000000; padding: 15px 35px; border-radius: 5px;">
+            <li><strong>Données :</strong> Adresse IP, type de navigateur et horodatage.</li>
+            <li><strong>Finalité :</strong> Diagnostic de sécurité, maintenance et protection contre les accès malveillants.</li>
+            <li><strong>Conservation :</strong> Les journaux de connexion sont supprimés après une période de 6 mois.</li>
+        </ul>
+        
+        <p style="font-size: 12px; color: #777;"><em>Note : Aucun cookie publicitaire n'est déposé. Vos données ne sont jamais cédées à des tiers.</em></p>
     </div>
 </div>
 
